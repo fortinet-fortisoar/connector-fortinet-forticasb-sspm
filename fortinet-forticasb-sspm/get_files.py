@@ -23,7 +23,7 @@ def get_files(config, params):
             "to_record_updated_date": params.get('updateDateTimeTo')
         }
         response = api_query_call(config, query=query, endpoint=FILES_API_ENDPOINT)
-        return response.json()
+        return response
     except Exception as err:
         logger.exception(err)
         raise ConnectorError(err)

@@ -18,7 +18,7 @@ def get_identities(config, params):
             "limit": params.get('limit'),
         }
         response = api_query_call(config, query=query, endpoint=IDENTITIES_API_ENDPOINT)
-        return response.json()
+        return response
     except Exception as err:
         logger.exception(err)
         raise ConnectorError(err)

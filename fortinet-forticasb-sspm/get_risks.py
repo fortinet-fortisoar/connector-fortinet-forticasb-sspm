@@ -21,8 +21,9 @@ def get_risks(config, params):
             "max_score": params.get('maximumScore'),
             "sort_field": params.get('sortField')
         }
+
         response = api_query_call(config, query=query, endpoint=RISK_API_ENDPOINT)
-        return response.json()
+        return response
     except Exception as err:
         logger.exception(err)
         raise ConnectorError(err)
