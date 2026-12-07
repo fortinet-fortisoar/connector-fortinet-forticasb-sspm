@@ -1,8 +1,8 @@
 {
     "name": "fortinet-forticasb-sspm",
     "version": "1.0.0",
-    "label": "Fortinet FortiCASB-SSPM",
-    "description": "FortiCASB-SSPM (SaaS Security Posture Management) is a cloud-based solution that provides visibility into security risks, user activities, identities, and data exposure across connected SaaS applications via API integration.",
+    "label": "Fortinet FortiCASB",
+    "description": "FortiCASB (SaaS Security Posture Management) is a cloud-based solution that provides visibility into security risks, user activities, identities, and data exposure across connected SaaS applications via API integration.",
     "publisher": "Fortinet",
     "contributor": "Julian Petersohn",
     "cs_approved": true,
@@ -23,8 +23,8 @@
                 "visible": true,
                 "editable": true,
                 "value": "https://example.app.suridata.ai",
-                "description": "URL for the tenanat of FortiCASB-SSPM. For Example: https://<customer_name>.app.suridata.ai",
-                "tooltip": "URL for the tenanat of FortiCASB-SSPM. For Example: https://<customer_name>.app.suridata.ai"
+                "description": "URL for the tenant of FortiCASB-SSPM. For Example: https://<customer_name>.app.suridata.ai",
+                "tooltip": "URL for the tenant of FortiCASB-SSPM. For Example: https://<customer_name>.app.suridata.ai"
             },
             {
                 "title": "Integration Key",
@@ -282,7 +282,7 @@
                         "File Deleted",
                         "File Moved",
                         "File Copied",
-                        "File Downloded",
+                        "File Downloaded",
                         "File Shared",
                         "File Sharing Revoked",
                         "File Shared Internally",
@@ -511,7 +511,68 @@
                 }
             ],
             "open": false,
-            "output_schema": {}
+            "output_schema": {
+                "content": {
+                    "files": [
+                        {
+                            "hash": "",
+                            "path": "",
+                            "device": "",
+                            "category": "",
+                            "file_name": "",
+                            "created_by": "",
+                            "permissions": {
+                                "tags": [],
+                                "is_shared": "",
+                                "shared_link": "",
+                                "tags_counts": {},
+                                "external_tags": [],
+                                "is_shared_link": "",
+                                "shared_link_type": "",
+                                "shared_externally": [],
+                                "shared_internally": [],
+                                "external_tags_counts": {},
+                                "shared_externally_by": [],
+                                "shared_internally_exist": "",
+                                "shared_link_expiration_date": ""
+                            },
+                            "source_fqdn": "",
+                            "updated_date": "",
+                            "creation_time": "",
+                            "content_length": "",
+                            "file_extension": "",
+                            "allocation_size": "",
+                            "last_write_time": "",
+                            "extraction_state": "",
+                            "last_access_time": "",
+                            "last_modified_by": "",
+                            "violated_policy_id": "",
+                            "record_created_date": "",
+                            "extraction_ended_date": "",
+                            "ocr_scan_task_created": "",
+                            "extraction_started_date": "",
+                            "access_permissions_users_groups": {
+                                "count": "",
+                                "structure": [
+                                    {
+                                        "name": "",
+                                        "type": "",
+                                        "email": "",
+                                        "roles": []
+                                    }
+                                ],
+                                "owner_email": ""
+                            }
+                        }
+                    ]
+                },
+                "pagination": {
+                    "next_page": "",
+                    "page_token": "",
+                    "page_records": "",
+                    "total_records": ""
+                }
+            }
         },
         {
             "title": "Get Audit Log",

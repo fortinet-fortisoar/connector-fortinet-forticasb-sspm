@@ -14,6 +14,18 @@ ACTIVITIES_API_ENDPOINT = '/api/v2/user-activities'
 FILES_API_ENDPOINT = '/api/v2/files'
 AUDIT_API_ENDPOINT = '/api/v2/audit'
 
+error_msgs = {
+    400: 'Bad/Invalid Request',
+    401: 'Unauthorized: Invalid credentials provided failed to authorize',
+    403: 'Access Denied',
+    404: 'Not Found',
+    500: 'Internal Server Error',
+    503: 'Service Unavailable',
+    'time_out': 'The request timed out while trying to connect to the remote server',
+    'ssl_error': 'SSL certificate validation failed'
+}
+ 
+
 SORT_ORDER = {
     "Ascending": "ASC",
     "Descending": "DESC"
@@ -29,7 +41,7 @@ ACTIVITY_TYPES = {
     "File Deleted": "file_deleted",
     "File Moved": "file_moved",
     "File Copied": "file_copied",
-    "File Downloded": "file_downloaded",
+    "File Downloaded": "file_downloaded",
     "File Shared": "file_shared",
     "File Sharing Revoked": "file_sharing_revoked",
     "File Shared Internally": "file_shared_internally",

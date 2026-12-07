@@ -21,7 +21,7 @@ def get_audit_log(config, params):
             "end_date": params.get('endDate')
         }
         response = api_query_call(config, query=query, endpoint=AUDIT_API_ENDPOINT)
-        return response.json()
+        return response
     except Exception as err:
         logger.exception(err)
         raise ConnectorError(err)
