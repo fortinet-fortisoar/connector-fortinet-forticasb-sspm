@@ -21,12 +21,9 @@ class Forticasb_sspm(Connector):
 
     def check_health(self, config=None, *args, **kwargs):
         try:
-            response = api_query_call(config, query="limit=1", endpoint=RISK_API_ENDPOINT)
-            if response.ok:
-                logger.info("Connector is available")
-                return True
-            else:
-                raise ConnectorError(f"Error {response.status_code} - {response.text}")
+            response = api_query_call(config, query="limit=1", endpoint=RISK_API_ENDPOINT)       
+            return True    
+               
         except Exception as err:
             logger.exception(err)
             raise ConnectorError(err)
